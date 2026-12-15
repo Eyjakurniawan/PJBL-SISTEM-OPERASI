@@ -1,8 +1,7 @@
 # PJBL-SISTEM-OPERASI
 LAPORAN PROJECT AKHIR 
 Perancangan dan Implementasi System Daemon Linux untuk Monitoring Sistem dan Backup Otomatis Menggunakan systemd pada Kali Linux 
-<img width="920" height="300" alt="logo-umrah" src="https://github.com/user-attachments/assets/c35d6a83-e7cd-4c09-9a84-635abe9651fd" />
-
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/b60b0661-91fd-4b9d-a1da-f02ea1e92c9e" />
 
 Dosen pengampu: Feri Irawan, S.Kom., M.Kom. 
 
